@@ -38,7 +38,15 @@ Docker container with pre-configured application are available in public reposit
 
 ## User Types
 There are 4 types of users, based on the user type Options and UI will differ
-* Super user - One only user per deployment
+* Super user - One only user per deployment (password: 123)
 * Admin - Multiple Admins per school
 * Teacher - Assigned to staff working in school
 * Student
+
+## Dummy Data Setup
+For demo purpose dummy data can be created using "Sample Data" in side navbar. For users ID's check "User management" in side navbar for userid and reset password for user u want to login.
+
+Default Pass for Dummy Data
+* Admin: 123
+* Student: 1234
+* Teacher: 1234
