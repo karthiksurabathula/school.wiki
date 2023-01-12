@@ -3,10 +3,17 @@ Application is divided into 2 parts
 * Angular application that provides ui to use the application
 
 ### Prerequisites
+* mysql-8
 * jdk-8u251
 * Angular 8 and below dependencies
   * [ng2-search-filter](https://www.npmjs.com/package/ng2-search-filter)
   * [ngx-cookie-service](https://www.npmjs.com/package/ngx-cookie-service)
+
+### mysql
+ip:port : localhost:3306
+database: school
+usesername: springboot
+password: Password
 
 ### Java Application
 To build application clone the repository, you should see **spring-boot** folder which contains the application logic, application itself is configured to generate **jar** file if you run the below command once the dependencies are downloaded
