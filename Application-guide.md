@@ -23,7 +23,7 @@ Using **Admin** user credentials when u login for first the there are few config
 2. Add Sections under Classes
 3. Add Periods and timings in a day
 4. Add all Subjects
-5. Add Staff - User id is created on new Staff
+5. Add Staff - User id is created on new Staff (Admin users can be assigned from here who has same permissions as admin user for the school)
 6. Add Subjects to Class
 
 Once all the above steps are done you can add details as per your requirement.
@@ -55,7 +55,7 @@ Below are tasks Teacher can perform
 10. Syllabus Updates
 
 ## Student Specific features
-Below are tasks Student can perform
+Below are tasks Student can perform, Student cannot login until he is mapped to a Class, Sec
 1. Exams and Marks specific to Student
 2. Attendance updates
 3. Period Timetable specific to student
