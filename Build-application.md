@@ -43,3 +43,6 @@ Run the below commands to install all the dependencies from **angular** folder
 Once the dependencies are downloaded, below command will generate production ready html files in **dist** folder    
 
 **ng build --prod** or **npm build**
+
+* Place all the files from dist/school in the httpd docs folder of apache to be deployed.
+* For the application to pass through cors additional config is required to httpd.conf from apache. For apache24 you can use the copy of httpd conf to get this working
