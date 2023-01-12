@@ -11,8 +11,11 @@ Application is divided into 2 parts
 
 ### mysql
 ip:port : localhost:3306
+
 database: school
+
 usesername: springboot
+
 password: Password
 
 ### Java Application
