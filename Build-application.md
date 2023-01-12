@@ -30,6 +30,12 @@ application can you run with below command.
 **java -jar \<application-name\>.jar**
 
 ### Angular Application
+
+**\*\*Seems the Application works with older angular only**
+
+Please use the link to download and install before initializing to avoid issue
+https://nodejs.org/download/release/v12.20.0/
+
 Run the below commands to install all the dependencies from **angular** folder  
 
 **npm install**  
